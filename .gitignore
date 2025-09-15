@@ -1,0 +1,6 @@
+.DS_Store
+CLAUDE.md
+
+# Claude PM local workspace
+.claude/epics/
+.claude/prds/
